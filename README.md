@@ -24,7 +24,7 @@ This project is saved as a **Tableau Packaged Workbook (`.twbx`)** created in **
 
 ### Option 1: Tableau Desktop
 1. Download or clone this repository.
-2. Double-click the `.twbx` file (`Tableau_PRJ_2_Rajesh-Dandwe_CX-139-JUNE - Evening.twbx`) to open it directly in **Tableau Desktop** (v2020.1 or newer recommended).
+2. Double-click the `.twbx` file (`Global_Disease_Analysis_Dashboard.twbx`) to open it directly in **Tableau Desktop** (v2020.1 or newer recommended).
 3. Use the bottom tabs and dashboard filters (**Year**, **Country**, **Disease**) to explore the data.
 
 ### Option 2: Tableau Public (Free)
